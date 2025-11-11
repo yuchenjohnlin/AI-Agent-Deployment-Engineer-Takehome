@@ -1,0 +1,7 @@
+{
+  "clarity": {"score": 9, "feedback": "The story is clear and easy to follow for children aged 5-10."},
+  "creativity": {"score": 8, "feedback": "The story of a princess befriending a baker's son is creative and engaging."},
+  "appropriateness": {"score": 10, "feedback": "The story is age-appropriate with a positive message about friendship and kindness."},
+  "structure": {"score": 9, "feedback": "The story has a well-defined structure and flows smoothly from beginning to end."},
+  "moral": {"score": 10, "feedback": "The story teaches valuable lessons about the importance of kindness and friendship."}
+}

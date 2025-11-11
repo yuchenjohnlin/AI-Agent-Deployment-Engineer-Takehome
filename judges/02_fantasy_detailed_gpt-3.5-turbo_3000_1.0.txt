@@ -1,0 +1,7 @@
+{
+  "clarity": {"score": 8, "feedback": "The story is clear and easy to follow for children."},
+  "creativity": {"score": 9, "feedback": "The magical elements and teamwork theme are creative and engaging."},
+  "appropriateness": {"score": 9, "feedback": "The story is suitable for children aged 5-10 with its fantasy theme."},
+  "structure": {"score": 8, "feedback": "The story has a good structure with a clear beginning, middle, and end."},
+  "moral": {"score": 9, "feedback": "The story teaches the importance of friendship and teamwork in overcoming challenges."}
+}

@@ -1,0 +1,7 @@
+{
+  "clarity": {"score": 9, "feedback": "The story is clear and easy to follow for children."},
+  "creativity": {"score": 8, "feedback": "The idea of using a windmill to solve a village's water problem is creative and engaging."},
+  "appropriateness": {"score": 10, "feedback": "The story is age-appropriate for children aged 5-10."},
+  "structure": {"score": 9, "feedback": "The story has a good structure and flows well from beginning to end."},
+  "moral": {"score": 10, "feedback": "The story teaches the importance of hard work, determination, and helping others."}
+}

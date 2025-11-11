@@ -1,0 +1,26 @@
+Write a wholesome and engaging story suitable for children aged 5–10, based on the given request and category.
+Category: {category}
+Request: {request}
+
+The category suggests the general theme and tone of the story.
+For example:
+- "fantasy": imaginative worlds, magical creatures, and wonder.
+- "realistic": everyday life, friendships, and relatable experiences.
+- "adventurous": excitement, discovery, and courage.
+- "romance": gentle friendship and kindness, suitable for children.
+- "scientific": curiosity, learning, and discovery.
+
+Before writing, quietly plot the story according to this story arc.
+You may adapt or invent your own structure — it does not have to follow a fixed pattern — but it should still feel complete, with a clear beginning, middle, and end.
+
+Story arc:
+1. Exposition
+2. Rising - things go well
+3. Falling - something goes wrong
+5. Rise - things go well again
+6. Climax
+5. Resolution
+
+Output a fascinating story that children will love following the arc, request, and category.
+Category: {category}
+Request: {request}

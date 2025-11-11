@@ -1,0 +1,7 @@
+{
+  "clarity": {"score": 8, "feedback": "The story is clear and easy to follow for children."},
+  "creativity": {"score": 9, "feedback": "The idea of finding a glowing crystal as a treasure is creative and engaging."},
+  "appropriateness": {"score": 9, "feedback": "The story is age-appropriate with themes of friendship and adventure."},
+  "structure": {"score": 8, "feedback": "The story has a good flow and structure, leading up to a satisfying conclusion."},
+  "moral": {"score": 10, "feedback": "The moral of valuing friendship over material possessions is well portrayed and impactful."}
+}

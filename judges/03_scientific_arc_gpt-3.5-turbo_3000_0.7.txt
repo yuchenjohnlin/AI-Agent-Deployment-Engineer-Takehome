@@ -1,0 +1,7 @@
+{
+  "clarity": {"score": 8, "feedback": "The story is clear and easy to follow for children."},
+  "creativity": {"score": 9, "feedback": "The idea of a young boy building a windmill is creative and engaging."},
+  "appropriateness": {"score": 9, "feedback": "The story is age-appropriate and can inspire young readers."},
+  "structure": {"score": 7, "feedback": "The story has a good flow but could benefit from more development in the middle."},
+  "moral": {"score": 8, "feedback": "The story teaches the value of hard work, innovation, and helping others."}
+}

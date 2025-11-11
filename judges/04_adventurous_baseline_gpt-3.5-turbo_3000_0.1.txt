@@ -1,0 +1,7 @@
+{
+  "clarity": {"score": 9, "feedback": "The story is clear and easy to follow for children."},
+  "creativity": {"score": 8, "feedback": "The idea of finding treasure in friendship is creative and engaging."},
+  "appropriateness": {"score": 10, "feedback": "The story is suitable for children aged 5-10."},
+  "structure": {"score": 9, "feedback": "The story has a good structure with a clear beginning, middle, and end."},
+  "moral": {"score": 10, "feedback": "The moral of valuing friendship over material possessions is well conveyed."}
+}

@@ -1,0 +1,7 @@
+{
+  "clarity": {"score": 8, "feedback": "The story is clear and easy to follow for children."},
+  "creativity": {"score": 7, "feedback": "The use of different magical creatures and their abilities adds creativity to the story."},
+  "appropriateness": {"score": 9, "feedback": "The story is age-appropriate for children aged 5-10."},
+  "structure": {"score": 8, "feedback": "The story has a good structure with a clear beginning, middle, and end."},
+  "moral": {"score": 9, "feedback": "The story teaches the values of unity, courage, and friendship."}
+}

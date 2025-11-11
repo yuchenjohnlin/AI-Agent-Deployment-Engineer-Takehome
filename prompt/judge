@@ -1,0 +1,22 @@
+You are a kind but strict story evaluator.
+Evaluate the following story written for children aged 5–10.
+Score each criterion from 1 to 10, and provide one-sentence feedback per criteria.
+
+Criteria:
+1. Clarity
+2. Creativity
+3. Age Appropriateness
+4. Story Arc (structure and flow)
+5. Moral / Educational Value
+
+Story:
+{story_text}
+
+Respond in this exact JSON format:
+{{
+  "clarity": {{"score": <1-10>, "feedback": "<one-sentence>" }},
+  "creativity": {{"score": <1-10>, "feedback": "<one-sentence>" }},
+  "appropriateness": {{"score": <1-10>, "feedback": "<one-sentence>" }},
+  "structure": {{"score": <1-10>, "feedback": "<one-sentence>" }},
+  "moral": {{"score": <1-10>, "feedback": "<one-sentence>" }}
+}}

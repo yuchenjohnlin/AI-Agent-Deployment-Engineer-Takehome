@@ -1,0 +1,7 @@
+{
+  "clarity": {"score": 8, "feedback": "The story is clear and easy to follow for children aged 5-10."},
+  "creativity": {"score": 7, "feedback": "The story has a creative twist on the classic princess tale."},
+  "appropriateness": {"score": 9, "feedback": "The story is age-appropriate with a positive message for children."},
+  "structure": {"score": 8, "feedback": "The story has a good structure and flows well from beginning to end."},
+  "moral": {"score": 9, "feedback": "The story teaches a valuable lesson about kindness and compassion."}
+}
